@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<body>
+	<h1>Quiz Program</h1>
+	<p id="question"></p>
+	<button id="option1"></button>
+	<button id="option2"></button>
+	<button id="option3"></button>
+	<button id="option4"></button>
+	<p id="result"></p>
+
+	<script>
+		var questions = [
+			{
+				question: "What is the capital of France?",
+				options: ["Berlin", "Paris", "London", "Rome"],
+				answer: 1
+			},
+			{
+				question: "What is the largest planet in our solar system?",
+				options: ["Earth", "Saturn", "Jupiter", "Uranus"],
+				answer: 2
+			},
+                        {
+				question: "What is the meaning of IT?",
+				options: ["Infolab Institute", "Acada", "Internet", "Information"],
+				answer: 0
+			}
+
+		];
+
+		var currentQuestion = 0;
+
+		function showQuestion() {
+			document.getElementById("question").innerHTML = questions[currentQuestion].question;
+			document.getElementById("option1").innerHTML = questions[currentQuestion].options[0];
+			document.getElementById("option2").innerHTML = questions[currentQuestion].options[1];
+			document.getElementById("option3").innerHTML = questions[currentQuestion].options[2];
+			document.getElementById("option4").innerHTML = questions[currentQuestion].options[3];
+		}
+
+		showQuestion();
+
+		document.getElementById("option1").addEventListener("click", checkAnswer);
+		document.getElementById("option2").addEventListener("click", checkAnswer);
+		document.getElementById("option3").addEventListener("click", checkAnswer);
+		document.getElementById("option4").addEventListener("click", checkAnswer);
+
+		function checkAnswer(event) {
+			var answer = event.target.innerHTML;
+			if (questions[currentQuestion].options.indexOf(answer) === questions[currentQuestion].answer) {
+				document.getElementById("result").innerHTML = "Correct!";
+			} else {
+				document.getElementById("result").innerHTML = "Incorrect!";
+			}
+			currentQuestion++;
+			if (currentQuestion < questions.length) {
+				showQuestion();
+			}
+		}
+	</script>
+</body>
+</html>

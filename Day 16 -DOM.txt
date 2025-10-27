@@ -1,0 +1,363 @@
+
+
+
+Nested Objects and Arrays:
+----------------------------
+
+Inside Array, we can take objects. Similarly inside Objects we can take array. Hence nesting of objects and arrays is possible.
+
+
+Eg:
+---------
+
+var brand=[  {name:'IBM', year: 1911, founded:'Herman'},
+                 {name:'Microsoft',year:1975,founded:'Bill Gates'},
+               {name:'Apple',year:1976,founded:'Steve Jobs'}
+          ];
+
+
+brand[0]["name"];   ---------> IBM
+brand[2]["year"];   --------->  1976
+
+
+------------------------------------------
+
+Eg2:
+---------
+
+var numbers={
+fg:[10,20,30],
+sg:[40,50,60],
+tg:[70,80,90]
+};
+
+numbers.sg[2];   -----> 60
+numbers.tg[1];   ----> 80
+
+
+
+-----------------------------------------------
+
+Object Methods:
+JavaScript Object can contain Methods also.
+
+var myobj={
+
+A:'Apple',
+B:'Banana',
+m1:function(){console.log("Good Evening All");}
+}
+
+
+We can invoke this method as follows: myobj.m1()
+
+
+++++++++++++++++++++++++++++++++
+
+this Keyword:
+
+
+Inside object methods, if we want to access object properties then we should use 'this' keyword.
+
+
+var brand={
+	name:'IBM',
+	 year: 1911,
+	founded:'Herman',
+	getInfo:function(){
+	console.log('Brand Name:'+this.name);
+	console.log('Founded Year:'+this.year);
+	console.log('Founded by:'+this.founded);
+	}
+	};	
+
+ brand.getInfo()
+
+
+++++++++++++++++++++++++++++++++++++++
+
+It is possible to refer already existing function as object method.
+
+Eg 1:
+-------
+
+function demo(){
+console.log('Hello Good Evening');
+	}
+
+var brand={
+name:'IBM',
+year: 1911,
+founded:'Herman',
+getInfo: demo
+};
+
+
+brand.getInfo();
+
+
+
+++++++++++++++++++++++++++++++++++++++++
+
+
+Output:
+-----------
+Hello Good Evening
+
+
+---------------------
+
+Eg 2:
+-------
+function demo(){
+console.log('Demo Function:'+this.name);
+}
+
+
+var brand={
+name:'IBM',
+year: 1911,
+founded:'Herman',
+getInfo: demo
+};
+
+
+
+brand.getInfo();
+
+
+Output: Demo Function: IBM
+
++++++++++++++++++++++++++++++++++++++++++++
+
+Mini Application
+--------------------
+
+
+var movies=[{name:'Bahubali',  isWatched:'true',   isHit:'true'},
+            {name:'Sanju',     isWatched:'false',  isHit:'true'},
+            {name:'Spider',    isWatched:'true',   isHit:'false'},
+]
+
+movies.forEach(function(movie){
+var result=""
+if(movie.isWatched=="true"){
+result=result+"I Watched "
+}
+ else{
+ result=result+"I have not seen "
+ }
+ result=result+movie.name
+ if(movie.isHit=="true"){
+ result=result+" and Movie is Hit!!!"
+ }
+ else{
+ result=result+" and Movie is Flop!!!"
+}
+ console.log(result)
+});
+
+++++++++++++++++++++++++++++
+
+
++++++++++++++++++++++
+DOM
+--------
+Stands for Document Object Model.
+
+
+
+DOM acts as interface between JavaScript and HTML, CSS.
+i.e By using DOM, JavaScript can communicate/connect with HTML and CSS.
+
+
+-----------
+
+All the JavaScript code, Outputs we have shown in console.
+Are we getting the results in HTML? 
+NO
+
+This DOM is able to get the results of Javascript to HTML.
+
+Refer the image.
+
+-----------------------
+
+
+
+Browser will construct DOM.
+All HTML tags will be stored as JavaScript objects.
+
+
+As browser constructs the DOM.
+To look at it,
+
+---------------------------
+
+Eg:
+---
+
+demo.html
+------------
+<html> 
+ 
+<head> 
+ 
+<title> Welcome to my Page</title>
+ 
+</head> 
+
+<body> 
+
+<h1>Hello, world!</h1> 
+
+<p>India is known for its culture</p> 
+
+</body>
+
+</html>
+------------------
+
+Run the page.
+
+Lets open the console
+
+
+ a = document.querySelector( 'h1');
+
+a
+
+Note: querySelector, returns the HTML element mentioned.
+
+
+---------------------------
+
+Now, I want to change the color.
+
+
+a.style.color = 'red';
+
+
+Note: color is a property.
+Syntax:
+--------
+object.style.color
+
+--------------------------
+
+Note: Java Script is communicating to the HTML Page using DOM.
+
+-----
+
+a.textContent='Sunil';
+------------
+
+Note: The textContent property that sets the text content.
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Eg2:
+--------
+Lets control website of Udemy.
+
+udemy.com
+
+Observe the title of Udemy website:
+Online Courses: Learn anything, On your schedule | Udemy.
+
+Lets open console.
+
+ a = document.querySelector( 'title');
+
+a.textContent='Learn from experts';
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Eg3:
+------
+
+We have many links in the udemy page.
+
+a = document.querySelectorAll( 'a');
+a[0];
+
+a[0].textContent ='sunil';
+
+
+
+Note: The querySelectorAll() method returns a collection of an elements as an Array.
+
+++++++++++++++++++++++++++
+Eg4:
+------
+
+links = document.querySelectorAll( 'a');
+
+for ( a of links ){
+a.textContent ='sunil';
+a.style.color ='white';
+a.style.background ='red';
+}
+
+
+
++++++++++++++++++++++++
+Eg 5:
+-----
+
+demo.html
+------------
+
+<html> 
+ 
+<head> 
+ 
+<title> Welcome to my Page</title>
+ 
+</head> 
+
+<body> 
+
+<h1>Hello, world!</h1> 
+
+<p>India is known for its culture</p> 
+
+</body>
+
+</html>
+
+--------------------------
+To look at the document of the above HTML page,
+
+
+Open the console: document
+
+We will get the entire document.
+
+Note: The complete HTML tags are under document.
+
+------------------------------------------
+
+
+
+
+
+To Display DOM Objects on the Console:
+----------------------------------------
+
+console.dir(document)
+Observe that Root element of DOM is document.
+
+
+
+Important DOM Attributes:
+
+1)	document.URL ----> This is original URL of the website
+2)	document.body ---> It returns everything inside body
+3)	document.head ---> It returns head of the page
+4)	document.links ---> It resturns list of all links of the page
+
+
+---------------------------------------
+

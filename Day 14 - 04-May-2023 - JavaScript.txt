@@ -1,0 +1,504 @@
+﻿[
+JavaScript variable scopes
+------------------------------
+Scope of the variable can be
+
+1) Global Scope
+2) Local Scope
+
+
+
+1)Global Scope:
+The variables which are declared outside of function are having global scope and these variables are available for all functions.
+
+
+
+var x=10
+
+function f1()
+{
+console.log(x);
+}
+
+
+function f2()
+{
+console.log(x);
+}
+
+f1();
+f2();
+
+-------------------
+
+
+
+
+
+
+
+
+2)Local Scope:
+
+
+The variables which are declared inside a function are having local scope and are available only for that particular function. Outside of the function we cannot these local scoped variables.
+
+
+
+function f1()
+{
+var x=10
+console.log(x);//valid
+ }
+
+
+
+f1();
+
+console.log(x);
+
+
+
+Error: //Uncaught ReferenceError: x is not defined
+
+
+---------------------
+
+
+var x=10
+
+ function f1()
+{
+    x=777;   //  we are not declaring any variable
+    console.log(x);
+ }
+
+
+function f2(){
+console.log(x);
+ }
+
+f1();
+f2();
+
+
+
+
+
+Output
+-------
+
+777
+777
+
+
+
+-------------------
+
+
+Eg
+-----
+
+var x=10
+
+ function f1()
+{
+    x=777;   //  we are not declaring any variable
+    console.log(x);
+ }
+
+
+function f2(){
+console.log(x);
+ }
+
+
+f2();
+f1();
+
+10
+777
+
+
+
+
+Output
+------------
+10
+777
+
+
+------------------------------------
+
+ var x=10
+
+       function f1(){
+var x=777;
+	console.log(x);
+ }
+
+ function f2(){
+console.log(x);
+ }
+
+ f1();
+ f2();
+
+
+777
+10
+
+
+
+
+
+Output
+-------
+777
+10
+
+------------------------
+
+
+Higher order functions
+--------------------------
+A function that accepts function as a parameter are called higher order functions.
+
+
+The setInterval() method repeats a given function at every given time-interval.
+setInterval(function, milliseconds);
+
+
+The interval id returned from setInterval()
+
+Eg:
+-------
+
+
+demo.js
+-------------
+function f1()
+{
+console.log('Hello')	
+console.log('Good Evening')
+}
+
+
+
+
+On developers console
+----------------------------
+
+setInterval(f1,3000)
+
+
+Note:  f1 will be called for every 3 seconds.
+
+
+The clearInterval(intervalId) method clears a timer set with the setInterval() method.
+
+
+clearInterval(1)
+
+----------------------------------------
+
+Anonymous Functions
+Some times we can define a function without name, such type of nameless functions are called anonymous functions.
+
+
+The main objective of anonymous functions is just for instant use (one time usage)
+
+Eg
+------
+
+Step 1: Have a look at this function.
+
+function()
+{
+console.log("Hello");
+}; 
+
+
+
+Step 2: COnvert into one line
+
+function() { console.log("Hello"); };
+
+
+
+Step 3: Calling anonymous functions from console 
+
+setInterval(function(){console.log("Hello");},3000); 
+
+
+
+To stop the calling
+clearInterval(2)
+
+
+----------------------
+
+----------------------
+JavaScript Arrays
+
+•	An array is an indexed collection of elements.
+
+•	The main advantage of arrays concept is we can represent multiple values by using a single variable so that length of the code will be reduced and readability will be improved.
+
+
+
+Without Arrays:
+var a=10; 
+var b=20; 
+var c=30; 
+var d=40;
+
+
+
+With arrays:
+var a=[10,20,30,40]
+
+
+
+Accessing Array Elements by using Index:
+
+By using index we can access array elements. JavaScript arrays follow 0-based index. i.e The index of first element is 0
+
+
+
+
+Eg:
+--------
+
+
+var friends=["John","Smith","Allen","King"]; 
+
+console.log(friends[0]); //John
+console.log(friends[3]); //King 
+
+
+
+
+
+
+Updating Array Elements by using Index:
+
+var friends=["John","Smith","Allen","King"]; 
+
+friends[1]="Blake"
+
+console.log(friends)  // ["John","Blake","Allen","King"]
+
+-------------------
+
+Adding New Elements to the Array by using Index:
+
+var friends=["John","Smith","Allen","King"]; 
+
+friends[4]="Martin";
+
+console.log(friends)//["John","Smith","Allen","King" , "Martin"]
+
+friends[40]="James";
+
+console.log(friends)   // ["John","Smith","Allen","King" , "Martin", empty x 35 , "James"]
+
+
+
+How to Create an Empty Array:
+-----------------------------------
+In two ways we can create an empty array
+-----------------------------------
+
+1st Way
+-----------
+var a=[];
+
+
+2nd Way
+---------------
+var a=new Array();
+
+
+
+How to find Length of Array:
+-----------------------------
+
+By using length property
+
+
+var friends=["John","Smith","Allen","King"]; 
+
+console.log(friends.length)//4
+
+----------------------
+
+Is JavaScript Array can hold elements of different datatypes?
+-------------------------------
+
+Yes
+
+Elements can be of other datatype also.
+
+Eg: 
+----
+
+var random_collection=["Sunil",10000,true,null]
+
+
+Important Methods related to JavaScript Arrays:
+-------------------------------------------------------
+JavaScript defines several methods which are applicable on arrays.
+
+The following are important methods
+
+
+1)	push()
+2)	pop()
+3)	unshift()
+4)	shift()
+5)	indexOf()
+6)	slice()
+
+
+1)	push():
+We can use push() method to add elements to the end of array. 
+After adding element this method returns length of the array.
+
+
+Eg
+-------
+
+var numbers=[10,20,30,40] 
+numbers.push(50)
+
+
+console.log(numbers)   // [10, 20, 30, 40, 50]
+ 
+ 2)	pop():
+The pop() method removes the last element of an array. 
+
+
+var numbers=[10,20,30,40] 
+console.log(numbers.pop())// 40
+console.log(numbers.pop())// 30
+console.log(numbers)// [10,20]
+
+
+3)	unshift():
+We can use unshift() method to add element in the first position. It is counter part of push() method.
+The unshift() method adds new element to the beginning of an array. 
+
+
+Eg:
+var numbers=[10,20,30,40] 
+numbers.unshift(50) 
+console.log(numbers)   //[50, 10, 20, 30, 40]
+
+
+ 4)	shift():
+We can use shift() method to remove and return first element of the array. It is counter part to pop() method.
+
+Eg:
+var numbers=[10,20,30,40] 
+numbers.shift() 
+console.log(numbers)//[20, 30, 40]
+
+
+5)	indexOf():
+•	We can use indexOf() to find index of specified element.
+•	If the element present multiple times then this method returns index of first occurrence.
+•	If the specified element is not available then we will get -1.
+
+
+
+Eg:
+var numbers=[10,20,10,30,40]; 
+console.log(numbers.indexOf(10))//0 
+console.log(numbers.indexOf(50))// -1
+
+
+6)	slice():
+•	We can use slice method to get part of the array as slice.
+•	slice(begin,end) --- returns the array of elements from begin index to end-1 index.
+
+•	slice() -- returns total array.This can be used for cloning purposes.
+
+
+Eg:
+var numbers=[10,20,30,40,50,60,70,80]
+
+
+var num1=numbers.slice(1,5) 
+
+
+console.log(num1)// [20, 30, 40, 50] 
+
+num2=numbers.slice()
+
+
+console.log(num2)// [10, 20, 30, 40, 50, 60, 70, 80]
+
+
+
+------------------------------
+
+
+
+
+
+
+
+
+
+Multi Dimensional Arrays:
+
+Sometimes array can contain arrays as elements.i.e array inside array is possible.
+Such type of arrays are considered as multi dimensional arrays or nested arrays.
+
+Eg:
+
+var nums=[[10,20,30],[40,50,60],[70,80,90] ]
+
+
+
+console.log(nums[0])        //[10,20,30] 
+
+console.log(nums[1])
+console.log(nums[2])
+
+
+console.log(nums[0][0])//10
+console.log(nums[1][0])
+
+
+
+
+
+
+Book Management Application:
+------------------------------
+
+
+demo.js
+-------------
+
+
+var books=[]
+var input=prompt("Which operation You want to perform [add|list|exit]:")
+while (input != "exit") {
+if (input=="add") {
+		var newBook= prompt("Enter Name of the Book:") 
+	books.push(newBook);
+	}
+	else if (input=="list") {
+	console.log("List Of Available Books:");
+	console.log(books);
+ }
+ else {
+	console.log("Enter valid option");
+ }
+ input=prompt("What operation You want to perform [add|list|exit]:")
+ }
+ console.log("Thanks for using our application");
+

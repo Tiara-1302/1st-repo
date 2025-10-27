@@ -1,0 +1,152 @@
+Span tag:
+--------------
+
+Inline styling
+----------------
+
+The <span> tag is an inline container used to mark up a part of a text
+<p>This is a sentence with a <span style="color: red;">highlighted</span> word.</p>
+
+
+<body>
+
+<div>
+
+<h1> UI Technologies are <span> very important  </span> in web development </h1>
+<h2> UI Technologies are very important in web development </h2>
+<h3> UI Technologies are very important in web development </h3>
+<h2> UI Technologies are very important in web development </h2>
+<h1> UI Technologies are very important in web development </h1>
+
+<p>  sdfsdfdsfsdfsd</p>
+
+</div>
+
+
+ </body>
+
+---------------------
+xyz.css
+
+
+body{
+	background-color: blue;
+}
+
+-------------------
+
+Creating HTML Forms
+-----------------------
+
+The <form> tag is used to create an HTML form for user input.
+
+Step 1:
+------------
+
+<html>
+
+<head>
+
+<link rel='stylesheet' href='xyz.css'>
+
+</head>
+
+<body>
+
+<p> Please login with your email id and password to create/View your digital visiting card</p>
+<h1> Student registration Form </h1>
+<form>
+Name: <input type="text" name="" value="" >
+      <input type="text" name="" value="" >
+       
+	<input type ="submit"  Value = "Login" >
+
+</form>
+ </body>
+
+</html>
+
+
+Step 2:
+--------------
+
+Create another HTML Page
+
+thankyou.html
+
+
+<html>
+
+<head>
+
+
+</head>
+
+<body>
+<h1> Thank You for submiting the details </h1>
+
+
+ </body>
+
+</html>
+
+++++++++++++++++++++++++++++++++++
+
+Step 3:  
+When button is clicked , we should get   --- thankyou.html
+
+For that we use action attribute in form tag
+
+The action attribute defines the action to be performed when the form is submitted.
+
+
+<form action="thank.html">
+
+================================
+
+Action can direct to URL also
+
+Eg:
+------
+<form action="https://www.logiclabstech.com/">
+
+===================================
+
+Observation:
+Change type attribute for input tag
+
+
+<input type="password" name=""  value="" >
+
+==================================
+
+Observation:
+<input type="email" name="" value="" >
+
+======================
+
+Observation:
+<input type="radio" name=""  value="" >
+
+===============================
+
+Observation:
+<input type="checkbox"  name=""  value="" >
+
+
+=====================================
+
+Using placeholder attribute
+
+
+ <input type="text" name="" placeholder="Enter Name" >
+
+=======================
+
+required attribute
+---------------------
+
+
+ <input type="text" name="" value="Enter Name" required>
+
+

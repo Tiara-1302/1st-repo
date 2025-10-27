@@ -1,0 +1,100 @@
+
+
+
+
+
+Course: Full Stack Web Development using Python and Django
+
+
+What is the  pre-requisite?-   Basic Python
+
+To develop web Applications, we should be aware of UI Technologies.
+
+To be a Full stack developer, the skills required
+Python + UI Technologies + Django
+
+
+You can develop web application after this course?
+
+
+What is Web Application?
+
+
+
+
+What is Web Application?
+-----------------------------
+
+https://www.spicejet.com/
+facebook.com
+
+To develop Web Application, we need
+1) Front-End Component
+2) Back-End Component
+
+What is Front End Component?
+----------------------------------
+https://www.spicejet.com/
+
+UI Technologies are required to develop Front End components.
+
+UI Technolgies are combination of HTML, CSS, Java Script, Bootstrap, jQuery etc
+
+
+CSS (Cascading Style Sheets) is used to style and layout web pages — for example, to alter the font, color, size, and spacing of your content, split it into multiple columns, or add animations and other decorative features
+
+
+BootStrap provides predefinied sytles. Makes developer work easy.
+
+Java Script
+---------------
+
+Java Script will add functionality to HTML Components.
+
+Eg:  To create a Button  -- HTML is required.
+TO make button beautiful -  CSS is required.
+
+When button is clicked --What action to be performed?  -- Java Script is required
+
+Java Script is also required for dynamic response.
+
+BootStrap and Jquery will provide libraries to develop web applications easily and fastly.
+
+
+
+---------------------------------------------------
+Back-End Component:
+Back-End Component is responsible for genearating the content that to be shown to the end user.
+
+
+That content is display by Front end.
+
+Eg:
+------------
+List of trains from Hyderabad to Delhi
+
+Output
+Train 1:   ABC Express
+Train 2:   PQR Express
+
+Back-end component is responsible to generate the data.
+
+Front-end component is used to display this data.
+
+
+--------------------------------
+Backend Component is divided into 3 Parts
+
+1. Language
+2. Framework
+3. Database
+
+Language - Java / Python / Dotnet
+Framework - Struts / JSF / Django / Flask / Pyramid
+Database - MongoDB/ Oracle / Mysql
+
+
+
+
+
+

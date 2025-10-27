@@ -1,0 +1,682 @@
+
+
+Bootstrap Forms:
+Bootstrap provides several classes for forms. The main important classes are
+
+
+1) form-group: It is responsible to maintain proper space between elements so that elements will be arranged properly.
+
+
+2) form-control: This class is responsible to make width as 100% for elements <input>, <textarea>, and <select>. It is also responsible for border styling.
+
+
+Eg:
+--------
+
+Basic Example Form:
+
+<html>
+<head>
+<title> My first html page </title>
+
+
+</head>
+
+<body> 
+
+<form> 
+
+<div class="form-group"> 
+
+<label for="exampleInputEmail1">Email address</label>
+
+
+<input type="email" class="form-control" id="exampleInputEmail1" placeholder="Email"> 
+
+</div> 
+
+<div class="form-group"> 
+
+<label for="exampleInputPassword1">Password</label> 
+
+<input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password"> 
+
+</div> 
+
+<div class="form-group"> 
+
+<label for="exampleInputFile">File input</label> 
+
+<input type="file" id="exampleInputFile"> 
+
+<p class="help-block">Example block-level help text here.</p> 
+
+</div> 
+
+<div class="checkbox"> 
+
+<label> 
+
+<input type="checkbox"> Check me out 
+
+</label> 
+
+</div> 
+
+<button type="submit" class="btn btn-default">Submit</button> 
+
+</form>
+
+
+
+</body>
+</html>
+
+Run the page.
+It looks like a normal form.
+
+Just link  bootstrap.css  using the below link
+
+<link rel="stylesheet" href="Bootstrap.css">
+
+
+Run the page.
+
+The form has better look and feel.
+
+---------------------------------------------------------
+
+To have margins to the form.
+
+Include the entire form in <div>  tag and apply container class.
+
+eg:
+-----
+
+<div class="container">
+    <form>
+	
+     </form>
+
+</div>
+
+
+----------------------
+
+Ex:
+-----
+
+
+<html>
+<head>
+<link rel="stylesheet" href="Bootstrap.css">
+
+<title> My first html page </title>
+
+
+</head>
+
+<body> 
+
+<div class="container">
+
+<form> 
+
+<div class="form-group"> 
+
+<label for="exampleInputEmail1">Email address</label>
+
+
+<input type="email" class="form-control" id="exampleInputEmail1" placeholder="Email"> 
+
+</div> 
+
+<div class="form-group"> 
+
+<label for="exampleInputPassword1">Password</label> 
+
+<input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password"> 
+
+</div> 
+
+<div class="form-group"> 
+
+<label for="exampleInputFile">File input</label> 
+
+<input type="file" id="exampleInputFile"> 
+
+<p class="help-block">Example block-level help text here.</p> 
+
+</div> 
+
+<div class="checkbox"> 
+
+<label> 
+
+<input type="checkbox"> Check me out 
+
+</label> 
+
+</div> 
+
+<button type="submit" class="btn btn-default">Submit</button> 
+
+</form>
+
+</div>
+
+</body>
+</html>
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+Inline Form
+
+In an inline form, all of the elements are inline, left-aligned, and the labels are alongside.
+
+Add class form-inline to the <form> element
+
+Eg:
+----
+
+<html>
+<head>
+<link rel="stylesheet" href="Bootstrap.css">
+
+<title> My first html page </title>
+
+
+</head>
+
+<body> 
+
+<div class="container">
+
+<form class="form-inline" action="/action_page.php">
+  <div class="form-group">
+    <label for="email">Email address:</label>
+    <input type="email" class="form-control" id="email">
+  </div>
+  <div class="form-group">
+    <label for="pwd">Password:</label>
+    <input type="password" class="form-control" id="pwd">
+  </div>
+  <div class="checkbox">
+    <label><input type="checkbox"> Remember me</label>
+  </div>
+  <button type="submit" class="btn btn-default">Submit</button>
+</form>
+
+</div>
+
+</body>
+</html>
+
+---------------------------------------------------
+
+Form Inputs
+---------------
+
+Textarea
+
+<html>
+<head>
+<link rel="stylesheet" href="Bootstrap.css">
+
+<title> My first html page </title>
+
+
+</head>
+
+<body> 
+
+
+<form class="form-horizontal" action="/action_page.php">
+  <div class="form-group">
+  <label for="comment">Comment:</label>
+  <textarea class="form-control" rows="5" id="comment"></textarea>
+</div>
+</form>
+
+</body>
+</html>
+
+
+Run the page
+-------------------
+
+Remove class from <textarea>  
+You will find the difference.
+
+
+
+------------------
+
+
+
+
+-----------------------
+
+
+----------------------------------------------
+
+Form Development by using Bootstrap Elements:
+
+
+Eg:
+---------
+
+<html>
+<head>
+<title> My first html page </title>
+
+<link rel="stylesheet" href="Bootstrap.css">
+
+</head>
+
+<body> 
+
+ 
+<form> 
+ 
+<!-- EMAIL SUBMISSION --> 
+ 
+<div class="form-group"> 
+ 
+<label for="exampleInputEmail1">Email address</label>
+
+ 
+<input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email"> 
+ 
+<small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.
+</small> 
+ 
+</div> 
+ 
+<!-- PASSWORD --> 
+ 
+<div class="form-group"> 
+ 
+<label for="exampleInputPassword1">Password</label> 
+ 
+<input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password"> 
+ 
+</div> 
+ 
+<!-- DROPDOWN SELECT --> 
+ 
+<div class="form-group"> 
+ 
+<label for="exampleSelect1">Example select</label> 
+ 
+<select class="form-control" id="exampleSelect1"> 
+
+<option>1</option> 
+
+<option>2</option> 
+
+<option>3</option> 
+
+<option>4</option> 
+
+<option>5</option> 
+
+</select> 
+
+</div>
+
+
+
+<!-- MULTIPLE SELECT OPTIONS --> 
+
+<div class="form-group"> 
+
+<label for="exampleSelect2">Example multiple select</label> 
+
+<select multiple class="form-control" id="exampleSelect2"> 
+
+<option>1</option> 
+
+<option>2</option> 
+
+<option>3</option> 
+
+<option>4</option> 
+
+<option>5</option> 
+
+</select>
+
+</div>
+
+
+
+
+
+<!-- FILE UPLOAD INPUT --> 
+
+<div class="form-group">
+
+
+
+<label for="exampleInputFile">File input</label> 
+
+<input type="file" class="form-control-file" id="exampleInputFile" aria-describedby="fileHelp"> 
+
+<small id="fileHelp" class="form-text text-muted">This is some placeholder block-level help text for the above input. It's a bit lighter and easily wraps to a new line.</small> 
+
+</div> 
+
+<!-- RADIO BUTTONS --> 
+
+<fieldset class="form-group"> 
+
+<legend>Radio buttons</legend> 
+
+<div class="form-check"> 
+
+<label class="form-check-label"> 
+
+<input type="radio" class="form-check-input" name="optionsRadios" id="optionsRadios1" value="option1" checked> 
+
+Option one is this and that—be sure to include why it's great 
+
+</label> 
+
+</div> 
+
+<div class="form-check"> 
+
+<label class="form-check-label"> 
+
+<input type="radio" class="form-check-input" name="optionsRadios" id="optionsRadios2" value="option2"> 
+
+Option two can be something else and selecting it will deselect option one 
+
+</label> 
+
+</div>
+
+
+
+<div class="form-check disabled"> 
+
+<label class="form-check-label"> 
+
+<input type="radio" class="form-check-input" name="optionsRadios" id="optionsRadios3" value="option3" disabled> 
+
+Option three is disabled 
+
+</label> 
+
+</div>
+
+
+</fieldset>
+
+
+
+<!-- CHECK BUTTON --> 
+
+<div class="form-check"> 
+
+<label class="form-check-label"> 
+
+<input type="checkbox" class="form-check-input"> 
+
+Check me out 
+
+</label> 
+
+</div>
+
+
+<button type="submit" class="btn btn-primary">Submit</button> 
+
+</form>
+
+
+</body>
+</html>
+
+
+Note: The <fieldset> tag is used to group related elements in a form.
+
+-------------------------------------
+
+3) Bootstrap: Navbars:
+
+
+Navbars are nothing but Navigation Bars. 
+Usually the navbars present on the top of the web page, which can be used for navigation purposes.
+
+How to create Navbar Template:
+
+<nav class="navbar navbar-expand-lg navbar-light"> 
+
+<nav class="navbar navbar-expand-lg navbar-light" style="background-color: orange;"> 
+
+</nav>
+
+---------------------------------------------------
+
+
+
+How to add Brand to the Navbar:
+
+
+<nav class="navbar navbar-expand-lg navbar-light"> 
+
+
+<div class="navbar-header"> 
+
+<a href="http://logiclabstech.com" class="navbar-brand">Logiclabs</a> 
+
+</div> 
+</nav>
+
+-------------------------------------------------------
+
+How to add remaining items to the Navbar:
+
+Items will be added in the form of unordered list.
+
+Each List item acts as Navbar item
+
+
+eg:
+---------
+
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light fixed-top
+
+<div class="navbar-header"> 
+
+<a href="http://logiclabstech.com" class="navbar-brand">Logiclabs</a> 
+
+</div> 
+
+<ul class="nav navbar-nav mr-auto">
+
+<li> <a href="#">Home</a></li> 
+
+<li> <a href="#">About Us</a></li> 
+
+<li> <a href="#">Gallary</a></li> 
+
+<li> <a href="#">Services</a></li> 
+
+</ul> 
+
+</nav>
+
+-----------------------------
+
+All these items will be added from Left Hand side
+
+
+How to add items to the Right Hand Side:
+
+
+
+
+<ul class="navbar-nav"> 
+
+<li> <a href="#">Home</a></li> 
+
+<li> <a href="#">About Us</a></li> 
+
+<li> <a href="#">Gallary</a></li> 
+
+<li> <a href="#">Services</a></li> 
+
+</ul> 
+
+
+</nav>
+
+-------------------------------
+
+To get space between items
+we have to apply nav-item class  to <li> tag
+
+
+<li class="nav-item"> <a href="#">Home</a></li> 
+
+<li class="nav-item"> <a href="#">About US</a></li> 
+
+<li class="nav-item"> <a href="#">Gallery</a></li> 
+
+<li class="nav-item"> <a href="#">Home</a></li> 
+
+Save and run the page
+
+No difference.
+
+-----------------------------
+
+We need to nav-link to <a>  tag
+
+
+<ul class="navbar-nav mr-auto"> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Home</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">About US</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Gallery</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Home</a></li> 
+
+</ul> 
+
+
+---------------------------------
+To add items to the left hand side
+-------------------------------------
+
+
+<ul class="navbar-nav ml-auto"> 
+
+( mr stands for margin right.
+  ml stands for margin left. )
+
+
+
+-----------------------
+
+
+<ul class="navbar-nav mr-auto"> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Home</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">About US</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Gallery</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Home</a></li> 
+
+</ul> 
+
+<ul class="navbar-nav mr-auto"> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Logout</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Settings</a></li> 
+
+<li class="nav-item"> <a class="nav-link" href="#">Help</a></li> 
+
+</ul> 
+
+
+++++++++++++++++++
+
+Adding content to page
+
+</nav>
+
+<p>
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+</p>
+
+
+Repeat <p> 10 times.
+
+Run the page.
+
+You can see the scroll bar.
+
+
+Can we fix the navbar at the top?
+--------------------------------------
+
+Just include  fixed-top
+
+<nav class="navbar navbar-expand-lg navbar-light fixed-top" 
+
+---------------------
+
+Change to fixed-bottom
+
+-------------------
+
+sticky-top
+
+What is the difference between fixed-top and sticky-top
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+How to implement Hamburger to Navbar:
+Step 1:
+
+<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+
+<ul>
+
+
+<div>
+
+Step 2:
+
+Include this lines after navbar-header
+
+
+
+<a href="http://logiclabstech.com" class="navbar-brand">Logiclabs</a> 
+
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+++++++++++++++++++++++++++++++++++++++++++
+
+

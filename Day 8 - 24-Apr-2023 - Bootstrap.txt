@@ -1,0 +1,450 @@
+Assignment: Chess Board Implementation
+------------------------------------------
+
+Have a look at the Image
+-------------------------------
+
+Step 1: Lets Design First row
+
+hello.html
+
+
+------------------------
+ 
+<html> 
+ 
+<head> 
+
+<title>Chess Board</title> 
+ 
+<link rel="stylesheet" href="xyz.css"> 
+
+</head> 
+
+<body> 
+
+<table border=1> 
+ 
+<tr> 
+ 
+<td id="white"></td> 
+ 
+<td id="black"></td> 
+ 
+<td id="white"></td> 
+ 
+<td id="black"></td> 
+ 
+<td id="white"></td> 
+
+<td id="black"></td> 
+ 
+<td id="white"></td> 
+ 
+<td id="black"></td> 
+ 
+</tr> 
+</table>
+</body>
+</html>
+
+-----------------------------------
+Run the page
+Note: Table is not visible.
+
+Step 2: Add border to the table
+
+<table border=1> 
+
+Now the Table is visible
+
+------------------------------
+Step 3: Create css file
+
+xyz.css
+-----------
+
+table{ 
+
+border: 1px groove red; 
+ 
+margin: 100px auto; 
+ 
+} 
+ 
+td
+{ 
+ 
+height: 50px; 
+
+width: 50px; 
+ 
+} 
+ 
+#white
+{ 
+ 
+background: white; 
+
+}
+
+#black{
+background: black; 
+
+}
+
+We are done with First row.
+------------------------------------------
+Step 4: 
+
+Copy the table rows and change id from 
+black to white and white to black.
+
+
+Table should have 8 rows.
+
+---------------------------------
+
+Bootstrap
+
+Bootstrap is the most commonly used framework for Front-End Development.
+
+(Django is the most commonly used web framework for back-end development with Python)
+
+Bootstrap providing several pre defined libraries for css and java script.
+
+Offical site for documentation of Bootstrap is www.getbootstrap.com
+
+------------------------
+
+To connect Bootstrap with HTML: 
+We can connect Bootstrap with HTML by using the following 2 ways 
+1) By using CDN 
+2) Locally
+
+
+1) By using CDN:
+--------------------------
+
+CDN  Stands for Content Delivery Network
+
+We need  add the following in the <head> part of our html	
+
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css">
+
+
+Ex:
+---
+First example
+
+
+Step 1:
+
+demo.html
+----------------
+
+<html> 
+ 
+<head>
+ 
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css"> 
+  
+<title>
+</title>
+
+</head> 
+<body> 
+
+<h1>This is First Bootstrap Demo</h1> 
+
+</body> 
+
+</html>
+
+Run  the page.
+
+Observation: 
+This is First Bootstrap Demo
+
+is having a different font.
+This is means style is applied to h1.
+
+---------------------------------------
+
+Step 2: Remove the <link > tag.
+
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css"> 
+
+
+Refresh the page.
+
+We get the regular output.
+
+
+----------------------------------------
+Using bootstrap locally:
+-----------------------
+
+Step 1:
+Download bootstrap.css file using the below URL
+
+https://github.com/twbs/bootstrap/releases/download/v4.1.1/bootstrap-4.1.1-dist.zip
+
+zip file contains bootstrap.css file.
+
+Observe: It is a css file of 8000 lines of code.
+
+Step 2: Copy the css file in the location of HTML file.
+
+Step 3: Link the css file to the HTML page.
+
+<link rel="stylesheet" href="Bootstrap.css">
+
+Run the HTML Page.
+-----------------------------------------
+
+Bootstrap is commonly used for the following elements
+
+1) Buttons 
+2) Forms 
+3) Nav 
+4) Grid
+
+-------------------------------
+
+
+Using Bootstrap buttons
+
+Most of the styles in Bootstrap are implemented as class styles.(ie class selectors)
+We can use these classes directly in our web application to improve look and feel.
+
+
+The following are commonly used classes
+
+1) container class 
+2) button related classes 
+3) jumbotron classes
+
+---------------------------------------
+Container Class:
+
+To center our elements we should use container class.
+
+demo.html
+---------------
+
+
+<div class="container"> 
+<h1>This is First Bootstrap Demo</h1> 
+</div>
+
+---------------------------------------------
+Button Classes:
+
+
+<button type="button" name="button" class="btn btn-success ">Login</button>
+
+
+To make our button as large:
+<button type="button" name="button" class="btn btn-success btn-lg ">Login</button>
+
+
+
+
+To make Button as disabled:
+
+<button type="button" name="button" class="btn btn-success" disabled="disabled">Login</button>
+
+
+Usage of Button related Classes for Anchor Tag:
+
+<a href="http://getbootstrap.com" class="btn btn-success btn-lg">Click Here for Bootstrap Documentation</a>
+
+
+------------------------
+
+
+
+Usage of Button related Classes for Input Tag:
+
+We can use button related classes for input tag also,but not recommended to use.
+
+Name: <input type="text" class="btn btn-success btn-lg" name="" value="">
+
+-------------------------
+
+How to Change Default Styles of Bootstrap:
+Based on our requirement we can customize/change bootstrap default styles.
+
+
+Eg:
+---------
+
+
+<html lang="en" dir="ltr"> 
+ 
+<head> 
+ 
+<link rel="stylesheet" href="Bootstrap.css"> 
+ 
+<style type="text/css"> 
+ 
+.btn-success{
+ 
+background: orange; 
+ 
+color: blue; 
+ 
+} 
+ 
+</style> 
+ 
+</head> 
+
+<body> 
+
+<div class="container"> 
+
+<button type="button" name="button" class="btn btn-success ">Login</button> 
+
+</div> 
+
+</body> 
+
+</html>
+
+----------------------------------------------------------
+
+Jumbotron Classes:
+A lightweight, flexible component that can optionally extend the entire viewport to showcase key content on our site.
+
+
+
+
+<div class="jumbotron"> 
+
+<h1>Hello, world!</h1> 
+
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, dsfsafd.</p> 
+
+<p><a class="btn btn-primary btn-lg" href="#" role="button"> Learn more</a></p> 
+
+</div> 
+
+</div>
+
+-----------------------------------------------------
+
+Bootstrap Forms:
+Bootstrap provides several classes for forms. The main important classes are
+
+
+1) form-group: It is responsible to maintain proper space between elements so that elements will be arranged properly.
+
+
+2) form-control: This class is responsible to make width as 100% for elements <input>, <textarea>, and <select>. It is also responsible for border styling.
+
+
+Basic Example Form:
+
+<html>
+<head>
+<title> My first html page </title>
+
+<link rel='stylesheet' href='abc.css'>
+
+</head>
+
+<body> 
+
+<form> 
+
+<div class="form-group"> 
+
+<label for="exampleInputEmail1">Email address</label>
+
+
+<input type="email" class="form-control" id="exampleInputEmail1" placeholder="Email"> 
+
+</div> 
+
+<div class="form-group"> 
+
+<label for="exampleInputPassword1">Password</label> 
+
+<input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password"> 
+
+</div> 
+
+<div class="form-group"> 
+
+<label for="exampleInputFile">File input</label> 
+
+<input type="file" id="exampleInputFile"> 
+
+<p class="help-block">Example block-level help text here.</p> 
+
+</div> 
+
+<div class="checkbox"> 
+
+<label> 
+
+<input type="checkbox"> Check me out 
+
+</label> 
+
+</div> 
+
+<button type="submit" class="btn btn-default">Submit</button> 
+
+</form>
+
+
+
+</body>
+</html>
+
+
+---------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

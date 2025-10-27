@@ -1,0 +1,699 @@
+How to write JavaScript to a seperate File and connect to HTML:
+-----------------------------------------------------------------
+
+
+
+
+Step 1: create js file
+
+
+demo.js
+---------------
+
+alert('Hello everyone good evening')
+
+
+Step 2: Use js file in HTML Page
+
+
+bbb.html
+------------
+
+
+<html>
+<head>
+<title> My first html page </title>
+
+
+</head>
+
+<body> 
+
+
+<h1>The power of Java Script</h1>
+
+<script type="text/javascript" src="demo.js"> </script>
+
+</body>
+</html>
+
+
+
+
+Note:  We can include <script>  tag in head part.  or in body part.
+
+
+Inside head part  ----> First js code will be executed and the  body will be executed.
+
+Inside body part  ----> It will be executed along with the body.
+
+
+Note: Most of the times, we include in the body part.
+
+
+Keep the script inside head and experience the difference. ( Use new window in the browser )
+
+
+
+Comparison Operators: 
+--------------------------
+
+10<20  true
+10<=20  true
+10>20  false
+10>=20  false
+
+10==20  false
+
+10 != 20  true
+
+------------------------------
+
+Difference between == and ===
+
+
+
+In the case of == operator internally type conversion will be performed. Hence if arguments are different types first both arguments will be converted to same type and then comparison will be performed. 
+
+Eg:
+--------
+
+  10 == '10'  -------------> true
+
+  10 === '10'
+
+
+
+
+
+But in the case === operator,
+type conversion won't be performed.
+
+10 === 10 ------------> true
+10 === '10' -----------> false
+
+----------------------------------------------
+
+It is recommended to use === operator because it is more specific.
+
+
+
+
+
+NaN (Not a Number):
+---------------------
+If the result is undefined then we will get NaN
+
+Eg:
+------
+
+0/0 -------> NaN
+
+
+Logical Operators:
+--------------------
+
+&& -----> AND
+|| -----> OR
+!  -----> Not
+
+
+  X && Y  ------------->
+
+
+If both arguments are true then only result is true. i.e if atleast one argument is false then the result is always false
+
+
+  X || Y  ------------>
+
+If atleast one argument is true then the result is true. i.e if both arguments are false then only result is false.
+
+
+Note:
+Zero Value always treated as false 
+
+Empty string treated as false 
+
+null, undefined, NaN are treated as false
+
+
+-------------------
+
+var x =10;
+var y =20;
+
+
+ x<10 && x != 5    ----------------> false 
+  F
+
+
+y>9 || x== 10     ---------------> true
+T
+
+
+!(x==y)           ---------------> true
+
+
+
+!(x=="10" || x=== y) && !( y!= 8 && x<=y) -------------------> false
+    T         F
+
+
+
+
+
+!(x !==1) && y === "20" -----------------------------------------> false
+   T
+   F
+
+
+
+
+
+-------------------------
+
+
+
+
+
+Conditional Statements
+
+
+1)	if
+2)	if else
+3)	else if
+
+
+Eg:
+--------
+
+bbb.html
+--------------
+
+<html>
+<head>
+<title> My first html page </title>
+
+<script type="text/javascript" src="demo.js"> </script>
+
+</head>
+
+<body> 
+
+
+<h1>The power of Java Script</h1>
+
+
+
+</body>
+</html>
+
+
+demo.js
+--------------
+
+var num = Number(prompt('Enter Any Number:'))
+if(num%2===0){ 
+	console.log('Given Number is Even')
+ alert('Given Number is Even')
+             }
+ else{
+	console.log('Given Number is Odd')
+	alert('Given Number is Odd') 
+ }
+
+-------------------------------
+
+
+
+
+
+
+Write Java Script code to print proper meaningful message based on provided country code
+-----------
+
+
+demo.js
+-------------
+
+var code = prompt('Enter Your favourite Country code:')
+ if(code=="IN"){
+	alert("India is known for its culture")
+ }
+
+ else if(code=="US"){
+	alert("US is known for its Tech Innvoation and sports")
+ }
+ else if(code=="UK"){
+	alert("UK is known for its literature")
+ }
+ else if(code=="SG"){
+ alert("SG is known as global financial center")
+ }
+ else{
+	alert('enter correct country code')
+ }
+
+
+------------------------
+
+Iterative Statements
+If we want to execute a group of statements iteratively, then we should go for iterative statements.
+
+
+In JavaScript there are 2 types of iterative statements
+1)	While Loop
+2)	For Loop
+
+
+1)While Loop:
+As long as some condition is true execute code, then we should go for while loop.
+
+Syntax:
+
+while(condition){ 
+body
+}
+
+
+
+
+Eg 1: To print Hello 10 times to the console
+
+demo.js
+-------------
+
+var count=1
+while(count<=10){
+ 
+console.log("Hello")
+count++ 
+}
+
+
+
+
+
+
+
+Check the console for the log.
+
+
+Eg 2: To print each character present inside a string?
+-------------------------------------------------------
+
+
+demo.js
+---------
+
+
+var s="sunil"
+
+ var i =0
+while(i<s.length){
+	console.log(s[i])
+	i++
+}
+
+
+For Loop
+----------------
+If we know the number of iterations in advance then we should use for loop.
+
+
+Syntax:
+for(initialization section; conditional check; increment/decrement section)
+{
+body;
+}
+
+Ex:
+-----------
+
+Eg 1: 
+To print "Hello" 10 times 
+
+
+
+for(var i=0;i<10;i++){ 
+console.log("Hello");
+}
+
+
+
+Eg 2: 
+
+
+To print all numbers which are divisible by 7 from 1 to 100: 
+
+demo.js
+---------
+
+for(var i=1;i<=100;i++){
+if(i%7==0){
+console.log(i)
+}
+}
+
+
+Functions
+------------------
+
+A JavaScript function is a block of code designed to perform a particular task.
+
+Advantange - code Reusability
+
+
+A JavaScript function is defined with the function keyword, followed by a name.
+
+
+Syntax of JavaScript Function:
+--------------------------------
+
+
+function functionName(arguments){ 
+body
+return value;
+}
+
+
+Ex:
+---------
+
+
+To print "Good Morning" message
+
+
+demo.js
+-------------
+
+
+function wish(){
+console.log("Good Morning!!!") 
+}
+
+
+
+ 
+wish()
+wish()
+wish()
+
+
+
+
+
+Functions with Arguments:
+-------------------------------
+
+A function can accept any number of arguments and these are inputs to the function. 
+Inside function body we can use these arguments based on our requirement.
+
+Eg: Write a function to accept user name as input and print wish message.
+
+
+
+demo.js
+-----------
+
+
+function wish(name){ 
+ 
+console.log("Hello "+name+" Good Morning!!!")
+}
+ 
+
+var name= prompt("Enter Your Name:")
+
+
+wish ( name )
+
+
+
+--------------------------------------------
+
+
+
+
+Functions with Default Arguments:
+
+We can provide default values for arguments. If we are not passing any value then only default values will be considered.
+
+
+Eg:
+------
+
+demo.js
+-------------
+
+function wish(name ='Guest'){ 
+ 
+console.log("Hello "+name+" Good Morning!!!")
+}
+ 
+
+wish ( 'sunil' )
+
+wish ()
+
+
+
+
+-----------------------
+
+Function with Return Values:
+A function can return values also.
+
+Eg:
+-------
+Write a Javascript function to take a number as argument and return its square value
+
+
+
+function square(num){
+return num*num;
+}
+
+var result=square(4)
+
+console.log("The Square of 4:"+result)
+
+console.log("The Square of 5:"+square(5))
+
+
+---------------------------------
+
+
+
+
+
+
+
+
+Write a Javascript function to take 2 numbers as arguments and return sum.
+
+function sum(num1,num2){
+return num1+num2;
+}
+
+var result=sum(10,20)
+
+console.log("The sum of 10,20 :"+result)
+console.log("The sum of 100,200 :"+sum(100,200))
+
+-------------------------------------
+
+
+
+
+Write a Javascript function to take a string as argument and return Capitalized string.
+
+
+
+function capitalize(str){
+ 
+return str[0].toUpperCase()+str.slice(1);
+}
+
+
+console.log(capitalize('sunny'))
+console.log(capitalize('bunny'))
+-------------------------
+
+The toUpperCase() method converts a string to uppercase letters.
+
+string.toUpperCase()
+
+-----------------------
+
+
+The slice() method extracts a part of a string.
+
+Syntax:
+string.slice(start, end)
+
+parameter start is	Required.
+The start position.
+(First character is 0).
+
+
+
+parameter end	Optional.
+Default is string length.
+
+------------------------------
+
+Note: Inside function if we are writing any statement after return statement,then those statements won't be executed, but we won't get any error.
+
+
+function square(n){
+return n*n;
+console.log("Function Completed!!!")
+}
+
+
+console.log(square(4));
+
+Output:  16
+
+Note: We do not get Function completed!!!
+
+----------------------------
+
+JavaScript variable scopes
+------------------------------
+Scope of the variable can be
+
+1) Global Scope
+2) Local Scope
+
+
+
+1)Global Scope:
+The variables which are declared outside of function are having global scope and these variables are available for all functions.
+
+
+
+var x=10
+
+function f1()
+{
+console.log(x);
+}
+
+
+function f2()
+{
+console.log(x);
+}
+
+f1();
+f2();
+
+-------------------
+
+2)Local Scope:
+
+
+The variables which are declared inside a function are having local scope and are available only for that particular function. Outside of the function we cannot these local scoped variables.
+
+
+
+function f1()
+{
+var x=10
+console.log(x);//valid
+ }
+
+
+f1();
+
+console.log(x);
+
+
+
+Error: //Uncaught ReferenceError: x is not defined
+
+
+---------------------
+
+
+var x=10
+
+ function f1()
+{
+    x=777;   //  we are not declaring any variable
+    console.log(x);
+ }
+
+
+function f2(){
+console.log(x);
+ }
+
+f1();
+f2();
+
+
+Output
+-------
+
+777
+777
+
+
+
+-------------------
+
+
+Eg
+-----
+
+var x=10
+
+ function f1()
+{
+    x=777;   //  we are not declaring any variable
+    console.log(x);
+ }
+
+
+function f2(){
+console.log(x);
+ }
+
+
+f2();
+f1();
+
+
+Output
+------------
+10
+777
+
+
+------------------------------------
+
+ var x=10
+
+       function f1(){
+var x=777;
+	console.log(x);
+ }
+
+ function f2(){
+console.log(x);
+ }
+
+ f1();
+ f2();
+
+
+
+Output
+-------
+777
+10
+
+------------------------

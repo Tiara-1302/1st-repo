@@ -1,0 +1,218 @@
+Self closing tags
+----------------------
+
+A self-closing tag in HTML is a kind of HTML tag that does not need to be closed manually by its closing tag.
+
+Some few self-closing tags are <input> , <br>  , <img>
+
+Break tag <br>
+---------------------
+
+The <br> tag inserts a single line break. 
+
+
+anchor tag  <a>:
+------------------
+
+The <a> tag defines a hyperlink, which is used to link from one page to another.
+
+The most important attribute of the anchor tag is the href attribute.
+
+href stands for hypertext reference
+
+Step 1:
+
+For Flight ticket booking <a> click here </a>
+
+Step 2:
+For Flight ticket booking <a href=https://www.spicejet.com>
+click here </a>
+
+Observe the difference
+
+Step 3:
+<a href=https://www.spicejet.com>
+
+Step 3: Good Practice to use "   "
+
+<a href="https://www.spicejet.com">
+
+<a href="https://www.infolabng.com">
+
+<a href="https://www.spicejet.com">
+
+-----------------------------------
+
+Table  tag
+-------------
+
+
+Allow web developers to arrange data into rows and columns.
+
+<table> to create table
+<thead> to specify head row
+<th> to specify column data in head row(column name)
+
+<tr> to insert row in the table
+<td> to specify column data in the row/record
+
+
+Eg:
+----------
+
+ <table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Nigerite</td>
+    <td>Mr Idris</td>
+    <td>Nigeria</td>
+  </tr>
+  <tr>
+    <td>Infolab</td>
+    <td>Mr Abdullahi</td>
+    <td>Mexico</td>
+  </tr>
+</table> 
+
+
+---------------------------
+
+Observation: include border attribute
+<table border="1">
+
+-----------------------------
+input tag
+----------
+
+
+Within the form to collect end user input, we have to use <input> tag
+
+
+<input> tag will play very important role in form creation.
+
+Syntax:
+-------------
+
+<input type="" name="" value=""/>
+
+--------------------------------------------------
+
+Creation of Labels for HTML Elements
+
+
+We can define Label Text for our HTML Elements like Radio Buttons, Text Box etc by using <label> tag.
+
+Syntax: <label for="name">Enter Name:</label>
+
+
+Eg:
+--------
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+ <body>
+<p>Enter Name:</p>
+
+<input type="text" name="username" placeholder="Enter Name">
+
+</body>
+
+</html>
+
+
+Observation:
+
+In this case there is no relation between text box and paragraph
+
+Hence labels are used
+
+
+
+<label for="name">Enter Name:</label>
+<input id = "name" type="text" name="username" placeholder="Enter Name">
+
+
+
+Div Tag:
+---------------
+
+The <div> tag defines a division or a section in an HTML document.
+
+To make group of tags into single unit, so that we can apply stylesheet.
+
+Eg
+Step 1:
+
+
+create xyz.css
+
+h1{
+	color:red;
+}
+
+------------------------------------
+Step 2: link css to html page
+
+<head>
+<link rel='stylesheet' href='xyz.css'>
+
+rel  stands for relation
+rel can be stylesheet, author, license  etc
+
+-----------------------------------
+Step 3: Group of tags make a unit by using div tag.
+
+
+<body>
+ <div>
+
+<h1> UI Technologies are very important in web development </h1>
+<h2> UI Technologies are very important in web development </h2>
+<h3> UI Technologies are very important in web development </h3>
+<h2> UI Technologies are very important in web development </h2>
+<h1> UI Technologies are very important in web development </h1>
+</div>
+</body>
+
+----------------------
+
+Step 4: Apply style to div tag
+
+div{
+	color:red;
+}
+
+----------------------------
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

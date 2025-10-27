@@ -1,0 +1,311 @@
+
+Bootstrap: Grid System
+
+Grid System is the most fundamental and commonly used concept of Bootstrap.
+						
+
+
+
+To display our application layout properly on multiple devices of multiple screen sizes like desktop, laptop, tab, mobile etc, we should go for grid system.
+
+Refer the link
+https://www.quackit.com/html/html_editors/scratchpad/?example=/css/grid/examples/photo_gallery_auto-fill_evenly_sized_images
+
+
+click on preview
+
+Layout will be adjusted automatically based on the screen size.
+
+This can be achieved by using bootstrap grid system.
+
+--------------------------------------------------------------------------------
+
+Basic concept
+-------------------
+
+large screen --  more space  and more number of items.
+small screen -  less space  and less number of items.
+
+
+
+
+
+
+
+
+
+In Bootstrap we can split total screen into 12 columns.
+
+
+
+
+Draw the image.
+
+In 12 columns,  we can place 12 elements.  ( Each element will consume 1 column )
+
+In 12 columns,  we can place 6 elements.  ( Each element will consume 2 column )
+
+In 12 columns,  we can place 4 elements.  ( Each element will consume 3 column )
+
+
+
+Or
+
+e1X3 + e2X4 + e3X5  ------ total 3 elements  = 12 columns
+
+
+------------------------------------------------
+
+
+
+Allowed Screen size are
+------------------------------------------
+
+   xxl --   extra extra large screen ( LCD Screen )
+    xl  --  extra large screen ( LCD Screen )    
+    lg   --  Stands for large screen ( Desktop )
+    md   --  medium screen  ( Laptop )
+    sm   --  small screen ( tablet )
+    xs   --   extra small  ( Mobile )
+-------------------------------------
+
+
+
+We can implement grid by using 2 classes 
+1. row class: to define row 
+<div class="row">
+
+2. Within the row we can define columns by using the following class
+
+col-screenSize-noOfColumns
+
+
+Eg:
+---------
+
+<div class="row"> 
+
+<div class="col-lg-3">Element-1</div> 
+
+<div class="col-lg-3">Element-2</div> 
+
+<div class="col-lg-3">Element-3</div> 
+
+<div class="col-lg-3">Element-4</div> 
+
+</div>
+
+-----------------------
+
+
+
+
+Here row contains 4 elements.
+So, each element taking 3 columns length.
+
+Because total screen will have 12 columns
+
+--------------------------------------
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+<html> 
+ 
+<head> 
+ 
+<link rel="stylesheet" href="./css/Bootstrap.css"> 
+ 
+<meta charset="utf-8"> 
+ 
+<title></title> 
+ 
+ 
+</head> 
+ 
+<body> 
+ 
+<div class="container"> 
+ 
+<div class="row"> 
+
+<div class="col-lg-3 box">Element-1</div>
+
+
+<div class="col-lg-3 box">Element-2</div> 
+
+<div class="col-lg-3 box">Element-3</div> 
+
+<div class="col-lg-3 box">Element-4</div> 
+
+</div> 
+
+</div> 
+
+
+</body> 
+
+</html>
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Ex 2:  Include our own styling using style tag
+
+
+---------
+
+<html> 
+ 
+<head> 
+ 
+<link rel="stylesheet" href="Bootstrap.css"> 
+ 
+<meta charset="utf-8"> 
+ 
+<title></title> 
+ 
+<style> 
+ 
+.box{ 
+ 
+background:orange; 
+ 
+border:1px solid blue; 
+
+} 
+ 
+</style> 
+ 
+</head> 
+ 
+<body> 
+ 
+<div class="container"> 
+ 
+<div class="row"> 
+
+<div class="col-lg-3 box">Element-1</div>
+
+
+<div class="col-lg-3 box">Element-2</div> 
+
+<div class="col-lg-3 box">Element-3</div> 
+
+<div class="col-lg-3 box">Element-4</div> 
+
+</div> 
+
+</div> 
+
+</div> 
+
+</body> 
+
+</html>
+
+
+-----------------------
+
+
+
+
+
+Each elements of different column lengths also
+
+
+Ex:
+------
+
+<div class="row"> 
+
+<div class="col-lg-3 box">Element-1</div> 
+
+<div class="col-lg-6 box">Element-2</div> 
+
+<div class="col-lg-3 box">Element-3</div> 
+
+</div>
+
+Change the code and run the page.
+
+Note:
+---------
+
+total column length should be:12
+------------------------------------------------------------------
+In all screens  per row, 3 elements to be display.
+
+<div class="row"> 
+
+<div class="col-4 box">Element-1</div> 
+
+<div class="col-4 box">Element-2</div> 
+
+<div class="col-4 box">Element-3</div> 
+
+
+
+</div>
+
+-------------------
+
+To define Grid for multiple screens simultaneously
+------------------
+
+For large screen - 6 elements
+For medium screen - 4 elements
+For small screen - 3 elements
+For extra small screen - 2 elements
+
+
+<html> 
+ 
+<head> 
+ 
+<link rel="stylesheet" href="Bootstrap.css"> 
+ 
+<meta charset="utf-8"> 
+ 
+<title></title> 
+ 
+<style> 
+ 
+.box{ 
+ 
+background:orange; 
+ 
+border:1px solid blue; 
+
+} 
+ 
+</style> 
+ 
+</head> 
+ 
+<body> 
+ 
+<div class="container"> 
+ 
+
+<div class="row"> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box">Element-1</div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box">Element-2</div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box">Element-3</div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box">Element-4</div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box">Element-5</div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box">Element-6</div> 
+
+</div>
+
+
+</div>
+
+</body> 
+
+</html>
+
+----------------------------------------------

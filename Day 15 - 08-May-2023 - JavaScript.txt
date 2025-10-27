@@ -1,0 +1,544 @@
+
+
+
+
+------------------
+Retrieving Elements of Array:
+
+
+We can retrive elements of array by using the following ways
+1)	while loop
+2)	for loop
+3)	for-of loop
+4)	forEach method
+
+
+
+1)	while loop:
+------------------------
+
+
+ var nums=[10,20,30,40,50]
+
+	var i=0;
+	while (i<nums.length) {
+		console.log(nums[i]);
+	i++;
+	}	
+
+
+
+
+
+
+
+
+
+2) 	for loop:
+------------------------
+
+var nums=[10,20,30,40,50];
+
+for (var i = 0; i < nums.length; i++) { 
+console.log(nums[i]);
+ 
+ }
+
+
+
+
+
+------------------------
+3)	for-of loop:
+
+It is the convinient loop to retrieve elements of array.
+
+
+var colors=["red","blue","yellow", "green"];
+
+for (a of colors) {
+
+console.log('*****************');
+console.log(a);
+console.log('******************');
+
+}	
+
+---------------------------------
+
+
+
+
+
+4) 	forEach Method:
+
+forEach() is specially designed method to retrieve elements of Array.
+
+Syntax: arrayobject.forEach(function)
+
+For every element present inside array the specified function will be applied.
+
++++++++++++++++++++++++++++
+
+var brands=['dell','lenovo','HP','Asus','Apple'];
+
+function f1(a){ 
+
+console.log('*********************');
+console.log(a);
+console.log('*********************');
+
+}
+
+brands.forEach(f1)
+++++++++++++++++++++++++++++++++++++
+Preffered naming convention
+------------------------------
+
+var brands=['dell','lenovo','HP','Asus','Apple'];
+
+function printElement(element){ 
+
+console.log('*********************');
+console.log(element);
+console.log('*********************');
+
+}
+
+brands.forEach(printElement)
+
+
++++++++++++++++++++++++++++++++++++++++++++
+
+How to Delete Array Elements based on Index:
+
+We have to use splice() function.
+
+
+
+Syntax: arrayobject.splice(index,   numberofElements)
+
+
+It deletes specified number of elements starts from the specified index.
+
+
+Eg:
+--------
+
+var brands=['dell','lenovo','HP','Asus','Apple'];
+
+brands.splice(3,2);
+
+console.log(brands);
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Immutability vs Mutability
+-----------------------------
+
+Once we creates an array object,we are allowed to change its content.
+Hence arrays are Mutable.
+
+
+
+
+Eg:
+var numbers=[10,20,30,40]; 
+
+numbers[0]=777;
+ 
+console.log(numbers);      //[777,20,30,40]
+
+
+
+++++++++++++++++++++++++++++++++++++
+
+var a='Sunny';
+
+console.log(a[0,1]);
+
+console.log(a[1]);
+
+console.log(a);
+
+++++++++++++++++++++++++++++++++++++
+
+
+String objects are immutable.
+Once we creates string object,we cannot change the content.
+
+
+
+Eg
+-------
+
+var a='Sunny';
+a[0]='B';
+console.log(a);             
+
++++++++++++++++++++++++++++++++++++
+
+
+Eg
+---
+
+Write a JavaScript Function to find Maximum Value of the given Array?
+
+function max(array)
+{
+
+var max=array[0];
+
+for (var i = 1; i < array.length; i++) 
+{
+if (array[i] > max) {
+max=array[i];
+}
+
+}
+
+return max;
+}
+
+console.log(  max([10,20,30,40])  );    //40
+
+
++++++++++++++++++++++++++++++
+
+
+
+
+
+Book Management Application:
+------------------------------
+
+demo.js
+-------------
+var books=[];
+var input=prompt("Which operation You want to perform [add|delete|list|exit]:");
+
+while (input != "exit") {
+if (input=="add") {
+addBook();
+}
+else if (input=="list") {
+listBooks()
+}
+else if(input=="delete"){
+deleteBook()
+}
+else {
+console.log("Enter valid option");
+}
+input=prompt("What operation You want to perform [add|delete|list|exit]:")
+ }
+ console.log("Thanks for using our application");
+
+
+
+ function addBook(){
+	var newBook= prompt("Enter Name of the Book:")
+books.push(newBook);
+ }
+
+
+ function listBooks(){
+console.log("List Of Available Books:");
+	for (book of books) {
+	console.log(book);
+	}
+ }
+
+ function deleteBook(){
+	var name=prompt("Enter Book Name to delete:")
+var index=books.indexOf(name)
+	if(index== -1){
+	console.log("Specified book is not available");
+	}
+	else{
+	books.splice(index,1)
+	console.log("Specified Book Deleted");
+	}
+ }
+
++++++++++++++++++++++++++++++++++++++++++
+
+JavaScript Objects
+--------------------
+
+•	By using arrays we can store a group of individual objects.
+
+•	If we want to represent a group of key-value pairs then we should go for Objects.
+
+•	Array: A group of individual objects
+•	Object: A group of key-value pairs
+
+•	JavaScript objects store information in the form of key-value pairs.
+•	These are similar to Python Dictionary objects.
+
+
+Syntax: 
+var variableName={ key1:value1,  key2:value2,  ...};
+
+
+
+var brand={
+name:'IBM',
+year: 1911,
+founded:'Herman'
+};
+
+
+In the case of JavaScript objects, 
+no guarantee for the order and hence index concept is not applicable.
+
+-----------------------------------------------------------------------------
+
+How to access Values from Object:
+We can access values by using keys in the following 2 ways
+
+
+1)	obj["key"]
+
+Here quotes are mandatory
+Eg:  brand["founded"]    -----   Valid
+brand[founded]         ---  Uncaught ReferenceError: hero is not defined
+
+2) 
+2)	obj.key
+Here we cannot take quotes
+Eg: brand.founded
+
+----------------------------------------------------------------------------------
+
+
+var brand={
+name:'IBM',
+year: 1911,
+founded:'Herman'
+};
+
+console.log (   brand["founded"] );
+
+------------------------------------------------
+
+var brand={
+name:'IBM',
+year: 1911,
+founded:'Herman'
+};
+
+console.log (   brand.founded );
+
+-----------------------------------------------------
+
+How to create and initialize JavaScript Objects:
+
+To create empty object	
+var nums={};
+
+var nums=new Object();
+
+
+---------------------------------------------------------
+Once we creates empty object we can add key-value pairs as follows
+
+
+1st Way: 
+nums["fno"]=100; 
+nums["sno"]=200;
+
+
+2nd Way: 
+nums.fno=100; 
+nums.sno=200;
+
+
+----------------------------------------------------
+
+To Update Values:
+nums["fno"]=999 or 
+nums.fno=999
+
+------------------------------------------
+
+
+var nums={fno:100,sno:200,tno:300}
+
+for(key in nums){
+console.log(key); //To print only keys
+console.log(nums[key]); //To print only values
+console.log(key+":"+nums[key]); //To print both key and values
+}
+
+------------------------------------------------
+
+
+Differences between Arrays and Objects
+
+1) Arrays can be used to represent individual values
+Objects can be used to represent key-value pairs
+
+2) Order will be maintained in Arrays
+ Order concept not applicable for Objects
+
+3) By using index we can access and update data in arrays By using key we can access and update data in Objects
+
+--------------------------------------------
+
+
+Nested Objects and Arrays:
+Inside Array, we can take objects. Similarly inside Objects we can take array. Hence nesting of objects and arrays is possible.
+
+
+Eg:
+---------
+
+var brand=[  {name:'IBM', year: 1911, founded:'Herman'},
+                 {name:'Microsoft',year:1975,founded:'Bill Gates'},
+               {name:'Apple',year:1976,founded:'Steve Jobs'}
+          ];
+
+
+brand[0]["name"];   ---------> IBM
+brand[2]["year"];   --------->  1976
+
+
+------------------------------------------
+
+Eg2:
+---------
+
+var numbers={
+fg:[10,20,30],
+sg:[40,50,60],
+tg:[70,80,90]
+};
+
+numbers.sg[2];   -----> 60
+numbers.tg[1];   ----> 80
+
+
+
+-----------------------------------------------
+
+Object Methods:
+JavaScript Object can contain Methods also.
+
+var myobj={
+
+A:'Apple',
+B:'Banana',
+m1:function(){console.log("Good Evening All");}
+}
+
+
+We can invoke this method as follows: myobj.m1()
+
+
+++++++++++++++++++++++++++++++++
+
+this Keyword:
+
+
+Inside object methods, if we want to access object properties then we should use 'this' keyword.
+
+
+var brand={
+	name:'IBM',
+	 year: 1911,
+	founded:'Herman',
+	getInfo:function(){
+	console.log('Brand Name:'+this.name);
+	console.log('Founded Year:'+this.year);
+	console.log('Founded by:'+this.hero);
+	}
+	};	
+
+ brand.getInfo()
+
+
+++++++++++++++++++++++++++++++++++++++
+
+It is possible to refer already existing function as object method.
+
+Eg 1:
+-------
+
+function demo(){
+console.log('Hello Good Evening');
+	}
+
+var brand={
+name:'IBM',
+year: 1911,
+founded:'Herman',
+getInfo: demo
+};
+
+
+brand.getInfo();
+
+
+
+++++++++++++++++++++++++++++++++++++++++
+
+
+Output:
+-----------
+Hello Good Evening
+
+
+---------------------
+
+Eg 2:
+-------
+function demo(){
+console.log('Demo Function:'+this.name);
+}
+
+
+var brand={
+name:'IBM',
+year: 1911,
+founded:'Herman',
+getInfo: demo
+};
+
+
+
+brand.getInfo();
+
+
+Output: Demo Function: IBM
+
++++++++++++++++++++++++++++++++++++++++++++
+
+Mini Application
+--------------------
+
+
+var movies=[{name:'Bahubali',  isWatched:'true',   isHit:'true'},
+            {name:'Sanju',     isWatched:'false',  isHit:'true'},
+            {name:'Spider',    isWatched:'true',   isHit:'false'},
+]
+
+movies.forEach(function(movie){
+var result=""
+if(movie.isWatched=="true"){
+result=result+"I Watched "
+}
+ else{
+ result=result+"I have not seen "
+ }
+ result=result+movie.name
+ if(movie.isHit=="true"){
+ result=result+" and Movie is Hit!!!"
+ }
+ else{
+ result=result+" and Movie is Flop!!!"
+}
+ console.log(result)
+});
+
+++++++++++++++++++++++++++++

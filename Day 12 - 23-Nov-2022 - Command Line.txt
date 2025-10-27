@@ -1,0 +1,333 @@
+Command line Arguments
+----------------------------------
+
+
+Used to pass values from the command prompt.
+
+How to read command line arguments from test.py
+
+
+sys --- it is a predefinied module in python.
+
+sys  module contains one variable  - argv
+
+Using this variable, command line arguments are read.
+
+argv  is of type list.
+
+Lets proove
+-----------------------
+
+
+from sys import argv
+
+print ( type ( argv )  )
+
+----------------------
+
+print ( argv[0] )   ----------------  Always, first element is name of the python file.
+
+
+---------------------------
+from sys import argv
+
+print ( type ( argv )  )
+
+print ( argv[0] )
+
+print ( argv[1] )
+print ( argv[2] )
+-------------------------
+
+Run the above program , by passing the command line argument 10
+python sunil.py 10
+
+
+Observe the result
+
+---------------------------------------
+
+from sys import argv
+
+print ( type ( argv )  )
+
+print ( argv[0] )
+
+print ( argv[1] )
+
+print ( argv[2] )
+
+print ( argv[3] )
+
+---------------------------------
+
+python sunil.py 10  20  30
+
+Observe the result
+
+---------------------------
+
+print ( argv)
+
+Guess the output by including th above line.
+
+------------------------------------
+
+Understand the below program
+
+from sys import argv 
+
+print('The Number of Arguments:', len(argv)) 
+
+print('The List of Command Line Arguments:', argv) 
+
+print('Command Line Arguments one by one:') 
+
+for x in argv: 
+	print(x)
+
+-------------------------------------
+
+Note: len ( )  -------- returns length of the list
+
+
+------------------------
+
+Note:
+
+space is seperator between command line arguments.
+
+If  argument itself contains space then we should enclose within double quotes.
+
+
+Ex:
+
+python abu1.py 10 20 "idri Alao"
+
+--------------------------------------
+
+Give me the output of the program
+
+from sys import argv 
+print ( argv [1]  + argv [2] )
+
+---------------------------------------
+
+Conclusion:
+Command line arguments are in < fill in the blank >  form.
+
+------------------------------------------------------
+
+from sys import argv 
+print ( argv [1]  + argv [2] )
+
+
+print (  int (argv [1] )  +  int (argv [2] ) )
+
+print (  eval (argv [1] )  +  eval (argv [2] ) )
+
+
+-----------------------------------------------------
+Try this:
+
+from sys import argv 
+print ( argv [100])
+
+
+python sunil.py 10 20
+
+
+------------------------------------------
+
+Note:
+1) Importance of double quotes in command line arguments.
+2) Default type is str
+
+----------------
+
+Output Statements
+---------------------
+
+print ( )  ---------  used to get the output on the screen.
+
+
+Ex:
+
+print ( 'abc' )
+print ( )
+print ( 'efg' )
+
+
+Note:  Empty print function, always gives a new line.
+
+Try this
+-----------------
+
+print ('Hello \n World') 
+
+print('Hello\tWorld') 
+
+print(10 * 'Hello') 
+
+print('Hello' * 10) 
+
+print('Hello' + 'World')
+
+
+---------------------------------
+
+Used to print values in the variables
+
+----------------
+
+a,b,c = 10,20,30 
+
+print('The Values are :' ,  a  , b  , c)
+
+------------------
+
+We can pass any object (like list, tuple, set etc) as argument to the print() statement. 
+
+Ex:
+
+----------------------------------
+
+a=[10,20,30,40] 
+
+b=(10,20,30,40) 
+
+print( a ) 
+
+print( b )
+
+----------------------------------
+
+
+Print statement with replacement operator
+
+{  }  ----------  is called replacement operator
+
+--------------
+
+a = 'idris'
+
+b = 10000
+
+I want the output
+
+Hello idris,  your salary is 10000
+
+---------------------------------
+
+a = 'idris'
+
+b = 10000
+
+print ( 'Hello' , a  , 'Your salary is ' , b)
+
+
+print ( 'Hello {}  , Your salary is   {}'.format( a , b )   )
+
+----------------------------------------
+we can also use index in replacement operator.
+print ( 'Hello {0}  , Your salary is   {1}'.format( a , b )   )
+
+-------------------------------------
+
+One more ex
+
+-------------------
+
+name = 'sunil'
+
+salary = 10000
+
+
+print ( 'Hello {n}  , Your salary is   {s}'.format( n=name , s=salary )   )
+
+-----------------------
+Advantage:
+
+Order is not important , when we use the above format.
+
+-------------------
+
+Print ( ) with formatted string.
+-------------------
+
+Ex:
+------
+
+a = 10
+
+print ( 'a value is ' , a)
+
+print ( 'a value is %i ' %a )
+
+--------------------------
+
+a = 10
+b = 20
+c = 30
+
+print ( ' a = ' , a , 'b = ' , b , 'c = ' , c )
+
+
+print ( ' a = %i , b =%i , c =%i'  % ( a , b , c) )
+-----------------------
+
+Note:
+what is the importance of %i
+
+%i   ------- is format specifier of signed integer value.
+
+%f  ---------- is format specifier for  float value.
+
+%s  --------- is format specifier for  string value.
+
+----------------------
+
+One more example for more clarity
+
+a = 'Esther'
+
+b = 'lagos'
+
+print ( 'Hello %s  Your live in %s '  % ( a, b ) )
+
+-------------------------------------
+
+Compare replacement operator with formatted string
+
+-----------------------
+
+a = 70.456542
+
+print ( ' Value of a is {}'.format ( a ) )
+
+print ( ' Value of a is %2f ' %a )
+
+--------------------------------
+
+Both are behaving same.
+Formatted string advantage
+
+
+
+print ( ' Value of a is %3f ' %a )
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+

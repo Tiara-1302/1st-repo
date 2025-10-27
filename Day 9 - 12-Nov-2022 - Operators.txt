@@ -1,0 +1,141 @@
+
+
+Logical Operators
+-------------------------------
+
+We have 3 Logical Operators
+
+AND 
+OR
+NOT 
+
+------------------------
+
+ Behaviour of Logical Operators on boolean data types
+
+print ( True and True )                                   ---  True
+
+print ( True and False )		-- False
+
+print ( False and True )		-- False
+
+print ( False and False )		--  False
+
+
+
+
+
+------------------------------------
+
+
+
+print ( True or True )
+
+print ( True or False )
+
+print ( False or True )
+
+print ( False or False )
+
+------------------------------------
+
+print ( not True )
+
+print ( not False )
+
+---------------------------
+
+A simple authentication application
+
+Program which accepts username and password from the keyboard.
+
+username -  sunil
+
+password -  logiclabs
+
+I should get ouput as  Valid User
+
+otherwise   -----------  invalid User
+
+----------------------
+
+
+a = input ( 'Enter Username: ')
+b = input ( 'Enter Password: ' )
+
+if a == 'sunil'  and b == 'logiclabs':
+	print ( 'Valid User')
+else:
+	print ( 'Invalid User' )
+
+
+----------------------------
+
+ Behavior of Logical Operators on NON boolean data types
+--------------
+
+Note:
+
+0  ------ means false
+
+non zero ------ means  true
+
+
+Empty  string, list, set, tuple, dict   -----  False
+
+ 
+1) x  and  y   -------> Result is   x    or  y  ( but not boolean )
+
+If x  evaluates to False  ---------->  Then result is x
+If x  evaluates to True ----------->  Then result is y
+
+
+Ex:
+------
+print ( 10  and 20 )                       ----  20
+
+print ( 0  and 20 )                          ---  0
+
+
+
+
+print ( 'logic'  and 'labs' )                 ---  labs
+
+print ( ''  and 'labs' )                 ----
+
+
+     
+OR  operator
+----------------------
+1) x  or  y   -------> Result is   x    or  y  ( but not boolean )
+
+When  x  evaluates to True  ---------------  Then result is   x
+
+When  x  evaluates to False  ---------------  Then result is   y
+
+
+print ( 10  or   20 )                   ---  10
+
+print ( 0  or   20 )                   ---  20
+
+print ( []  or  'sunil' )                 --  sunil
+
+print ( 'logic'  or  'labs'  )                --    logic
+
+
+NOT  operator
+----------------------
+NOT operator  always returns boolean
+
+print ( not 'sunil' )                    --- False
+
+print ( not    '' )                            --  True
+
+print ( not 0 )                            -- True
+
+print ( not 10 )                       -- False
+
+------------------------
+
+
+

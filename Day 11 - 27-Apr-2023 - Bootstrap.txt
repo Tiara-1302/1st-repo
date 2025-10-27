@@ -1,0 +1,331 @@
+Nested Grid
+------------------
+
+
+
+Creating a grid inside another grid is called nested grid.
+
+
+<html> 
+ 
+<head> 
+ 
+<link rel="stylesheet" href="Bootstrap.css"> 
+ 
+
+<title></title> 
+
+<style> 
+ 
+.box{ 
+ 
+background:orange; 
+ 
+border:1px solid blue; 
+
+} 
+ 
+</style> 
+
+ 
+ 
+</head> 
+ 
+<body> 
+ 
+
+<div class="container">
+
+<div class="row"> 
+
+<div class="col-6 box">Element-1</div> 
+<div class="col-6 box">Element-2</div> 
+
+<div class="row"> 
+
+</div>
+
+
+
+</div> 
+
+
+
+</body> 
+
+
+</html>
+
+
+-------------------------
+
+
+Make changes to the first element.
+
+
+In place of element-1, i am creating a row.
+
+
+
+<div class="row box"> 
+
+</div>
+
+--------------------------
+Step 2:
+
+Inside row,  lets have columns
+
+<div class="row box"> 
+
+<div class="col-3 box">Element-1A</div> 
+<div class="col-3 box">Element-1B</div> 
+<div class="col-3 box">Element-1C</div> 
+<div class="col-3 box">Element-1D</div> 
+
+</div>
+
+
+---------------------------
+Run the page.
+
+
+
+--------------------
+
+Step 3: Lets have nested grid in the 2nd element also
+
+
+-----------------
+
+Eg:
+--------
+
+<html> 
+ 
+<head> 
+ 
+<link rel="stylesheet" href="Bootstrap.css"> 
+ 
+<title></title> 
+
+<style> 
+ 
+.box{ 
+ 
+background:orange; 
+ 
+border:1px solid blue; 
+
+} 
+ 
+</style> 
+
+</head> 
+ 
+<body> 
+ 
+<div class="container">
+
+<div class="row"> 
+
+<div class="col-6 box">
+
+<div class="row box"> 
+
+<div class="col-3 box">Element-1A</div> 
+<div class="col-3 box">Element-1A</div> 
+<div class="col-3 box">Element-1A</div> 
+<div class="col-3 box">Element-1A</div> 
+
+</div>
+
+
+</div> 
+
+<div class="col-6 box">
+
+
+<div class="row box"> 
+
+<div class="col-4 box">Element-2A</div> 
+<div class="col-4 box">Element-2A</div> 
+<div class="col-4 box">Element-2A</div> 
+
+
+</div>
+
+</div> 
+
+
+
+</div>
+</div>
+
+
+
+</body> 
+
+</html>
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Photo Gallery Application
+------------------------------
+
+Step 1: Create HTML Page
+gallery5.html
+
+In html, we use bootstrap related CDN
+
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+Step 2: We need Navbar in HTML Body
+
+<nav class="navbar navbar-default navbar-fixed-top " id="xxx"> 
+
+<div class="container"> 
+
+<div class="navbar-header"> 
+
+<a href="http://logiclabstech.com" class="navbar-brand" id="yyy">
+Data Center</a> 
+
+</div> 
+
+<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1"> 
+ 
+<ul class="nav navbar-nav">
+
+
+<li><a href="#">Home</a></li> 
+
+<li><a href="#">About Us</a></li> 
+
+<li><a href="#">Services</a></li> 
+
+</ul> 
+
+<ul class="nav navbar-nav navbar-right"> 
+
+<li><a href="#">Contact Us</a></li> 
+
+<li><a href="#">Logout</a></li> 
+
+</ul> 
+
+</div> 
+
+</div> 
+
+</nav>
+
+-------------------------------------------------------------------------------
+Step 3:  Add Jumbotron after Nav tag
+
+
+
+
+
+<div class="container"> 
+
+<div class="jumbotron"> 
+
+<h1> Data Center Photo Gallery</h1> 
+
+<p>You will find the hardware required for building the data center</p> 
+
+
+</div> 
+
+
+
+
+Run the Page:
+
+
+
+------------------------------------------
+Step 4: 
+I want to use my CSS file also.
+
+Include one more link tag
+
+<link rel="stylesheet" href="gallery5.css"> 
+
+
+----------------------------
+
+Step 5: Define style for jumbotron class
+
+Create CSS file
+
+gallery5.css
+
+
+.jumbotron{ 
+margin-top: 70px; 
+}
+
+
+------------
+Step 6: Add background color to jumbotron
+
+.jumbotron{ 
+margin-top: 70px;
+background: red;
+color: white;
+text-align: center;
+}
+
+
+--------------------
+Step 7: Lets add style to navbar
+
+.navbar{ 
+/* just remove navbar-default from navbar */ 
+background: blue; 
+
+}
+
+
+Step 8: Define style for anchor tag which is inside navbar
+
+.navbar a{ 
+color: white !important;
+
+}
+
+----------------
+
+Step 9:  Define grid after Jumbotron tag
+
+<div class="row"> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box"><img class="img-fluid" src="images.jpg" alt=""></div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box"><img class="img-fluid" src="images.jpg" alt=""></div>
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box"><img class="img-fluid" src="images.jpg" alt=""></div>
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box"><img class="img-fluid" src="images.jpg" alt=""></div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box"><img class="img-fluid" src="images.jpg" alt=""></div> 
+
+<div class="col-lg-2 col-md-3 col-sm-4 col-6 box"><img class="img-fluid" src="images.jpg" alt=""></div> 
+
+</div>
+
+-------------------------------------
+
+What is the need for scripting language?
+--------------------------------------------
+
+Java script can run on client side and server side.
+Browser can understand java script.
+
+Java Browser cannot understand.
+They can be used on Backend only.
+
+

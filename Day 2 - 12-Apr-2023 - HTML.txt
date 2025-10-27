@@ -1,0 +1,353 @@
+Can we develop Web Applications without Framework?
+Yes,
+
+70% to 80% of the code will be generated with framework is used.
+
+
+HTML
+-----------
+Stands for Hypertext Markup Language
+
+It is an important building block of Web Application.
+
+The purpose of the HTML is to define the structure of the page.
+
+
+Structure of HTML Page
+-----------------------------
+Every HTML Page will have two parts.
+
+1. Head
+2. Body
+
+
+Head contains metadata. 
+Like title, description, author keywords etc
+We also provide links to CSS files and JS files.
+
+Body
+--------
+The content which should be displayed to the end user 
+should be placed inside the body.
+
+First Example:
+==============
+
+<html>
+
+<head>
+</head>
+
+<body>
+My Name is Sunil
+</body>
+
+</html>
+
+
+
+----------
+
+Save the file with the name abc.html
+Open the file with browser.
+
+
+
+Note: are HTML tags case sensitive?
+
+Lets try..
+
+-----------------
+
+What is title of the page?
+
+
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+My Name is Sunil
+</body>
+
+</html>
+
+-----------------------
+
+Heading tags
+---------------
+HTML Supports 6 Heading tags.
+
+
+Eg:
+---------
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+My Name is Sunil
+<h1>  sunil </h1>
+<h2>  sunil </h2>
+<h3>  sunil </h3>
+<h4>  sunil </h4>
+<h5>  sunil </h5>
+<h6>  sunil </h6>
+</body>
+
+</html>
+
+-----------------------
+How to write comments in HTML?
+
+<!-- Anything here is considered as Comment -->
+
+Eg:
+-----
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+<!--My Name is Sunil  -->
+<h1>  sunil </h1>
+<h2>  sunil </h2>
+<h3>  sunil </h3>
+<h4>  sunil </h4>
+<h5>  sunil </h5>
+<h6>  sunil </h6>
+</body>
+
+</html>
+
+-----------------------
+
+Paragraph tag  <p>:
+
+Used  to represent paragraph of text.
+
+
+Eg:
+-----
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+This is first line
+This is Second Line 
+This is Third Line 
+This is Four Line 
+</body>
+
+</html>
+
+
+Observe the Ouptut
+Content is shown in one line.
+
+Include paragraph
+Still the content is shown in one line.
+
+
+Use this code
+-----------------
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+<h1> Welcome to home Page </h1>
+<p>
+This is first line
+This is Second Line </p>
+
+<p>This is Third Line 
+This is Four Line </p>
+
+
+</body>
+
+</html>
+
+-----------------------
+
+In HTML indentation is not important.
+
+-----------
+Bold and Italics
+-------------------
+bold tag<b>
+
+italic tag <i>
+
+
+Eg:
+--------
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+<h1> Welcome to Covid Information Site </h1>
+<p>
+Globally, as on 6 April 2023, <i>there have been 762,201,169 confirmed cases of COVID-19,</i> including 6,893,190 deaths, <b>reported </b>to WHO </p>
+
+
+</body>
+
+</html>
+
+----------------------
+
+
+<b>  and <i>  are outdated now.
+
+<strong>  is used for bold
+<em>  is used for italics
+
+Lets replace <b> with <strong>
+<i>  with <em>
+
+<em> stands for emphasis
+
+==========================================
+
+Lists
+----------
+
+
+There are 2 types of lists
+1) Ordered List
+2) Unordered List
+
+
+1)Ordered List:
+
+An ordered list starts with the <ol> tag. Each list item starts with the <li> tag. The list items will be marked with numbers by default
+
+
+<ol>
+<li>Laptop</li>
+<li>Desktop</li>
+<li>Printer</li>
+<li>Headphones</li>
+</ol> 
+
+-------------------
+2) Unordered List
+
+An unordered list starts with the <ul> tag. Each list item starts with the <li> tag. The list items will be marked with bullets (small black circles) by default
+
+
+<ul>
+<li>Laptop</li>
+<li>Desktop</li>
+<li>Printer</li>
+<li>Headphones</li>
+</ul> 
+
+
+------------------------
+
+
+Nested Lists:
+We can take list inside list, which are nothing but nested lists.
+
+
+Eg:
+--------
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+<h1> Welcome to our Store </h1>
+
+<ol>
+<li>Laptop</li>
+<li>Desktop</li>
+<li>Printer</li>
+<li>Headphones</li>
+<ul>
+<li>bose</li>
+<li>sony</li>
+<li>Sennheiser</li>
+</ul>
+</ol>
+
+</body>
+
+</html>
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Embed Image inside HTML:
+--------------------------------
+
+The <img> tag is used to embed an image in an HTML page.
+
+The <img> tag has two required attributes:
+
+src - Specifies the path to the image ( location )
+alt - Specifies an alternate text for the image, if the image for some reason cannot be displayed
+
+
+
+<html>
+
+<head>
+<title> My first html page </title>
+</head>
+
+<body>
+<h1> Welcome to our Store </h1>
+
+<ol>
+<li>Laptop</li>
+<li>Desktop</li>
+<li>Printer</li>
+<li>Headphones</li>
+<ul>
+<li>bose</li>
+<li>sony</li>
+<li>Sennheiser</li>
+</ul>
+</ol>
+
+ <img src="tree.jpg" />
+
+</body>
+
+</html>
+
+.........................................................attribute
+Using alt
+
+<img src="tree.jpg" alt="tree photo" />
+
+
+
+ 

@@ -1,0 +1,219 @@
+Module
+----------------
+
+
+Module is file which is collection of variables and functions.
+
+Lets Experience it.
+
+
+Create a new  python file
+
+	
+a=888
+b=999
+def c ( a, b ):
+	print ( a +b )
+
+def d ( a, b ):
+	print ( a *b )
+
+
+
+
+
+
+Note: Save the above file with extension hello.py
+Now,  hello is the module name.
+
+Now, we can use the hello module in other files.
+
+Create a new python file.
+
+import hello
+
+hello.c  ( 10, 20 )
+
+hello.d  ( 10, 20 )
+
+
+Save the above lines with extension sunil.py
+
+Run sunil.py  from command prompt.
+
+
+----------------------------------------------
+
+Lets create one more python file
+
+
+import hello
+
+hello.c  ( 5, 6 )
+
+hello.d  ( 5, 6 )
+
+
+Save the above lines with extension sunil2.py
+
+Run sunil2.py  from command prompt.
+
+------------------------------
+
+Look at the module,
+
+We have 2 functions    -   c  and d
+
+
+Its always good practice to have meaningful  names to the functions.
+
+ Lets rename c  with add
+ 
+ Lets rename d  with prod
+
+---------------------------------------------------
+
+ Now, in sunil.py  and sunil2.py  
+
+  we need to call using the new names add and prod   accordingly.
+
+-------------------------------
+
+  Advantage: Code reusability.
+
+--------------------------------------------
+
+
+  Inbuilt Modules
+----------------------------
+  Python is having predefined modules.  Predefined modules are called Inbuilt Modules.
+
+   We can use the functions from the Inbuilt modules, as per the requirement.
+
+
+ Few examples of Inbuilt Modules
+------------------------------------------
+ 1)  math
+ 2) random
+ 3) time
+ 4) threading
+     and many more
+
+
+How to know the functions available in a particular Module.
+
+------------------------------
+
+import math
+print ( dir ( math ) )
+
+
+--------------------------
+Observation: It returns list.
+It returns list.
+
+----------------------------
+Now, I want to know the squareroot value of 25
+
+---------------------
+
+create a new file
+
+import math
+
+print ( math.sqrt ( 25 ) )
+
+print ( math.pi )
+
+print ( math.floor ( 3.9 ) )
+
+print ( math.ceil ( 3.9 ) )
+
+print ( math.pow ( 3 , 2 ) )
+
+---------------------------
+
+We can create alias name for module using   "as"  key word.
+
+--------------------------------
+
+
+
+create a new file
+
+import math  as  z
+
+print ( z.sqrt ( 25 ) )
+
+print ( z.pi )
+
+print ( z.floor ( 3.9 ) )
+
+print ( z.ceil ( 3.9 ) )  
+
+print ( z.pow ( 3 , 2 ) )
+---------------------------
+
+Good practice to have alias name same as m ( good convention )
+
+So the code changes to below
+
+import math  as  m
+
+print ( m.sqrt ( 25 ) )
+
+print ( m.pi )
+
+print ( m.floor ( 3.9 ) )
+
+print ( m.ceil ( 3.9 ) )  
+
+print ( m.pow ( 3 , 2 ) )
+---------------------------
+
+If we create alias name, we cannot use  module name
+
+print ( math.pow ( 3 , 2 ) )
+
+
+Note: once alias is created. we should not use module name.
+
+
+------------
+
+Try this:
+
+from math import sqrt
+
+print ( sqrt ( 25 ) )
+
+
+Note:  If you do not want to use module name / as alias name ,
+
+we can use the above syntax
+
+
+---------
+
+print ( pi )   -  error
+
+
+Beacause, we imported only sqrt
+
+---------------------
+
+Change the code
+
+from math import sqrt, pi
+      
+ 
+-------------------
+
+from math import *
+
+
+To directly use all the functions and constants.
+
+
+
+
